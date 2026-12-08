@@ -18,6 +18,9 @@ SVG & PNG files are available for BitFi, bfBTC and bfUSD brand assets.
 
 ## Logos
 
+### BFI Icon
+![BFI icon](../.gitbook/assets/BFI-logo-symbol-color.png)
+
 ### bfBTC Logo
 ![bfBTC logo](../.gitbook/assets/bfBTC-logo-symbol-color.png)
 
